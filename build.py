@@ -5,7 +5,7 @@ from html import escape
 from urllib.parse import quote
 from pathlib import Path
 
-SITE = "https://peterto002.github.io/tatiana-panova/"
+SITE = "https://tatianapanova.github.io/"
 TG = "https://t.me/tatifomichova"
 IG = "https://www.instagram.com/tatiii_panova"
 BOT = "https://t.me/RestartClub_womencircle_bot"
