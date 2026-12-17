@@ -9,7 +9,7 @@ SITE = "https://peterto002.github.io/tatiana-panova/"
 TG = "https://t.me/tatifomichova"
 IG = "https://www.instagram.com/tatiii_panova"
 BOT = "https://t.me/RestartClub_womencircle_bot"
-PRICE = dict(session="9 777 €", journey="97 777 €", more1="977 €", more2="1 977 €", club="25 €")
+PRICE = dict(session="1 777 €", journey="17 777 €", more1="977 €", more2="1 977 €", club="25 €")
 PRICE = {k: v.replace(" ", "\u00a0") for k, v in PRICE.items()}
 LANGS = ("ru", "uk", "en")
 
@@ -60,7 +60,7 @@ html = f"""<!DOCTYPE html>
 
 <main>
 <section class="hero" id="top">
-<figure>{img("hero",1152,2048,"Татьяна Панова в белом костюме в золотом свете","Тетяна Панова в білому костюмі в золотому світлі","Tatiana Panova in a white suit in golden light",lazy=False)}</figure>
+<figure>{img("hero",1200,1600,"Татьяна Панова улыбается, белый костюм на тёмном фоне","Тетяна Панова усміхається, білий костюм на темному тлі","Tatiana Panova smiling in a white suit on a dark background",lazy=False)}</figure>
 <div><h1><span>Tatiana</span><span>Panova</span></h1>
 {t("p","Жизнь, в&nbsp;которой возможно всё. И&nbsp;Вы в&nbsp;ней настоящая.","Життя, в&nbsp;якому можливо все. І&nbsp;Ви в&nbsp;ньому справжня.","A life where everything is possible. And You, in it, entirely Yourself.",'class="lead"')}
 <div class="row">{tg(("Написать Татьяне","Написати Тетяні","Write to Tatiana"),("Здравствуйте, Татьяна! Хочу познакомиться и узнать о работе с Вами.","Вітаю, Тетяно! Хочу познайомитися й дізнатися про роботу з Вами.","Hello Tatiana! I would like to meet You and learn about working with You."),"btn light")}{t("a","Выбрать свой формат","Обрати свій формат","Find Your format",'class="link" href="#sessions"')}</div></div>
@@ -87,7 +87,7 @@ html = f"""<!DOCTYPE html>
 {ticks(("1 онлайн-встреча, 1–2 часа","1 онлайн-зустріч, 1–2 години","1 online meeting, 1–2 hours"),CHANNELS,PRIVATE)}
 <div class="price">{PRICE['session']}</div>
 {tg(("Записаться на сессию","Записатися на сесію","Book a session"),("Здравствуйте, Татьяна! Хочу записаться на личную сессию.","Вітаю, Тетяно! Хочу записатися на особисту сесію.","Hello Tatiana! I would like to book a personal session."))}</div></article>
-<article class="offer"><figure>{img("direct",1200,1600,"Татьяна в белом костюме смотрит в камеру","Тетяна в білому костюмі дивиться в камеру","Tatiana in a white suit looking into the camera")}</figure><div>
+<article class="offer"><figure>{img("mentoring",1152,2048,"Крупный портрет Татьяны","Великий портрет Тетяни","Close portrait of Tatiana")}</figure><div>
 {t("h3","Личное сопровождение","Особистий супровід","Personal mentoring")}
 {t("p","Месяц рядом. От внутреннего разрешения до решений, которые меняют Вашу жизнь и Ваше дело.","Місяць поруч. Від внутрішнього дозволу до рішень, які змінюють Ваше життя і Вашу справу.","A month side by side. From inner permission to the decisions that change Your life and Your work.")}
 {ticks(("5 онлайн-встреч по 1–2 часа","5 онлайн-зустрічей по 1–2 години","5 online meetings, 1–2 hours each"),("1 месяц личного сопровождения","1 місяць особистого супроводу","1 month of personal support"),CHANNELS,PRIVATE)}
@@ -120,13 +120,10 @@ html = f"""<!DOCTYPE html>
 {t("p","4 эфира с приглашёнными экспертами, подкасты, практики, дневник RESTART и поддерживающее женское окружение.","4 ефіри із запрошеними експертами, подкасти, практики, щоденник RESTART і підтримка жіночого кола.","4 live sessions with guest experts, podcasts, practices, the RESTART journal and a supportive circle of women.")}</div>
 {ext(("Вступить в клуб","Приєднатися до клубу","Join the club"),BOT,"btn")}</div></section>
 
-<div class="strip" tabindex="0" role="region" aria-label="Tatiana Panova, photos">{img("gaze",1200,1600,"Крупный портрет Татьяны","Великий портрет Тетяни","Close portrait of Tatiana")}{img("mono",1152,2048,"Чёрно-белый портрет Татьяны","Чорно-білий портрет Тетяни","Black and white portrait of Tatiana")}{img("profile",1080,1436,"Татьяна в профиль","Тетяна у профіль","Tatiana in profile")}{img("candles",1200,1799,"Татьяна на лестнице со свечами","Тетяна на сходах зі свічками","Tatiana on a staircase with candles")}{img("garden",1200,1600,"Татьяна в саду","Тетяна в саду","Tatiana in a garden")}{img("table",1200,1799,"Татьяна у круглого стола","Тетяна біля круглого столу","Tatiana at a round table")}{img("halo",1152,2048,"Солнце в кудрях Татьяны","Сонце в кучерях Тетяни","Sunlight in Tatiana’s curls")}{img("sofa",1200,1600,"Татьяна на диване","Тетяна на дивані","Tatiana on a sofa")}{img("sun",1200,1600,"Татьяна смеётся на солнце","Тетяна сміється на сонці","Tatiana laughing in the sun")}</div>
+<div class="strip" tabindex="0" role="region" aria-label="Tatiana Panova, photos">{img("gold",1152,2048,"Татьяна в золотом свете","Тетяна в золотому світлі","Tatiana in golden light")}{img("mono",1152,2048,"Чёрно-белый портрет Татьяны","Чорно-білий портрет Тетяни","Black and white portrait of Tatiana")}{img("profile",1080,1436,"Татьяна в профиль","Тетяна у профіль","Tatiana in profile")}{img("candles",1200,1799,"Татьяна на лестнице со свечами","Тетяна на сходах зі свічками","Tatiana on a staircase with candles")}{img("garden",1200,1600,"Татьяна в саду","Тетяна в саду","Tatiana in a garden")}{img("direct",1200,1600,"Татьяна в белом костюме смотрит в камеру","Тетяна в білому костюмі дивиться в камеру","Tatiana in a white suit looking into the camera")}{img("halo",1152,2048,"Солнце в кудрях Татьяны","Сонце в кучерях Тетяни","Sunlight in Tatiana’s curls")}{img("sofa",1200,1600,"Татьяна на диване","Тетяна на дивані","Tatiana on a sofa")}{img("sun",1200,1600,"Татьяна смеётся на солнце","Тетяна сміється на сонці","Tatiana laughing in the sun")}</div>
 
 <section class="dates" id="dates">{t("h2","Встретимся вживую","Зустріньмося наживо","Let us meet in person")}
 <ol>
-{date("2026-12-20","20.12",("Карта желаний 2027","Карта бажань 2027","Vision Board 2027"),
-("Предновогодний бранч Women Circle с @klymenko_di: итоги года, карта желаний, метафорические карты. Варшава, 16:00, 188&nbsp;zł, всего 10 мест.","Передноворічний бранч Women Circle з @klymenko_di: підсумки року, карта бажань, метафоричні карти. Варшава, 16:00, 188&nbsp;zł, лише 10 місць.","A pre-New Year Women Circle brunch with @klymenko_di: the year in review, vision boards, metaphoric cards. Warsaw, 16:00, 188&nbsp;zł, only 10 places."),
-("Здравствуйте, Татьяна! Хочу на бранч «Карта желаний 2027» 20 декабря.","Вітаю, Тетяно! Хочу на бранч «Карта бажань 2027» 20 грудня.","Hello Tatiana! I would like to join the Vision Board 2027 brunch on 20 December."))}
 {date("2026-12-21","21.12",("Женский круг «Живая Я»","Жіноче коло «Жива Я»","Women’s circle “The Living Me”"),
 ("Круг в день зимнего солнцестояния ведёт Татьяна. Практики завершения, церемония благодарности и 21 желание. Варшава, Eneryoga Studio, 14:00–16:00.","Коло в день зимового сонцестояння веде Тетяна. Практики завершення, церемонія вдячності та 21 бажання. Варшава, Eneryoga Studio, 14:00–16:00.","A winter solstice circle led by Tatiana. Practices of completion, a gratitude ceremony and 21 wishes. Warsaw, Eneryoga Studio, 14:00–16:00."),
 ("Здравствуйте, Татьяна! Хочу на женский круг «Живая Я» 21 декабря.","Вітаю, Тетяно! Хочу на жіноче коло «Жива Я» 21 грудня.","Hello Tatiana! I would like to join the women’s circle on 21 December."))}
