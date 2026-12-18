@@ -1,0 +1,20 @@
+rules_version = '2';
+// Paste into Firebase console → Firestore Database → Rules, then replace ADMIN_EMAIL.
+// Visitors can only write their own visit record (its id is random and never readable);
+// only the signed-in admin can read or delete records.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /visits/{id} {
+      allow read, delete: if request.auth != null && request.auth.token.email == 'ADMIN_EMAIL';
+      allow create, update: if id.size() == 20
+        && request.resource.data.keys().hasOnly(['v', 'vid', 'start', 'ua', 'fine', 'vw', 'vh', 'sw', 'sh', 'dpr', 'tz',
+             'ref', 'utm', 'secs', 'lang', 'dur', 'active', 'depth', 'm', 'clicks', 'contact', 'ts'])
+        && request.resource.data.v == 1
+        && request.resource.data.m is string && request.resource.data.m.size() < 400000
+        && request.resource.data.clicks is list && request.resource.data.clicks.size() <= 300
+        && request.resource.data.secs is list && request.resource.data.secs.size() <= 64
+        && request.resource.data.ts == request.time;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}
